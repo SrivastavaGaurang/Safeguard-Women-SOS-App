@@ -1,0 +1,31 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    background-color: #0D0D0D;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #1A1A1A; }
+  ::-webkit-scrollbar-thumb { background: #D32F2F; border-radius: 3px; }
+}
+
+@layer components {
+  .card { @apply bg-dark-card rounded-2xl p-5 border border-dark-border; }
+  .btn-danger { @apply bg-sos hover:bg-sos-dark text-white font-bold py-3 px-6 rounded-xl transition-all duration-200; }
+  .btn-ghost { @apply border border-dark-border text-gray-300 hover:border-sos hover:text-white py-2 px-4 rounded-xl transition-all duration-200; }
+  .input { @apply bg-dark-card border border-dark-border text-white rounded-xl px-4 py-3 w-full focus:outline-none focus:border-sos transition-colors; }
+  .label { @apply text-gray-400 text-sm mb-1 block; }
+  .stat-card { @apply card flex flex-col gap-2; }
+  .badge-active { @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-900 text-red-200; }
+  .badge-resolved { @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-900 text-green-200; }
+}

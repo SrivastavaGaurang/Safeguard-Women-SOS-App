@@ -1,0 +1,28 @@
+# Node
+node_modules/
+backend/.env
+web/.env
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/google-services.json
+android/build/
+android/app/build/
+*.iml
+
+# Web build
+web/dist/
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
